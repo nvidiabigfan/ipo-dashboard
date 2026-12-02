@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T20:23:03+09:00",
+  "updated_at": "2026-12-03T02:56:53+09:00",
   "domestic": [
     {
       "name": "씨아이에스케미칼",
@@ -579,10 +579,22 @@
       "ticker": "FBLLU",
       "exchange": "NASDAQ Global",
       "sector": "",
-      "ipo_date": "2026-11-25",
-      "price": 10.0,
+      "ipo_date": "2026-12-04",
+      "price": null,
       "valuation": null,
-      "raised": "$100,000,000",
+      "raised": "$115,000,000",
+      "description": "",
+      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-12"
+    },
+    {
+      "name": "Research Alliance Corp V",
+      "ticker": "RACV",
+      "exchange": "TBD",
+      "sector": "",
+      "ipo_date": "2026-11-09",
+      "price": null,
+      "valuation": null,
+      "raised": "$62,000,000",
       "description": "",
       "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-11"
     },
@@ -787,18 +799,6 @@
       "price": null,
       "valuation": null,
       "raised": "$100,000,000",
-      "description": "",
-      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-11"
-    },
-    {
-      "name": "Research Alliance Corp V",
-      "ticker": "RACV",
-      "exchange": "TBD",
-      "sector": "",
-      "ipo_date": "2026-11-09",
-      "price": null,
-      "valuation": null,
-      "raised": "$62,000,000",
       "description": "",
       "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-11"
     },
@@ -1367,18 +1367,6 @@
       "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-10"
     },
     {
-      "name": "Accelevation Holdings Corp.",
-      "ticker": "ACCV",
-      "exchange": "TBD",
-      "sector": "",
-      "ipo_date": "2026-09-02",
-      "price": null,
-      "valuation": null,
-      "raised": "$540,000,000",
-      "description": "",
-      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-09"
-    },
-    {
       "name": "ROZE AI INC.",
       "ticker": "RZAI",
       "exchange": "NASDAQ Capital",
@@ -1771,18 +1759,6 @@
       "price": null,
       "valuation": null,
       "raised": "$2,530,000,000",
-      "description": "",
-      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-09"
-    },
-    {
-      "name": "LiPower New Energy Holdings Ltd",
-      "ticker": "LPNE",
-      "exchange": "TBD",
-      "sector": "",
-      "ipo_date": "2026-09-02",
-      "price": null,
-      "valuation": null,
-      "raised": "$34,500,000",
       "description": "",
       "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-09"
     },
