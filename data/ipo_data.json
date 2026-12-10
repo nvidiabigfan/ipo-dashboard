@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T16:23:29+09:00",
+  "updated_at": "2026-12-10T19:58:32+09:00",
   "domestic": [
     {
       "name": "범한메카텍(구.두산메카텍)",
@@ -127,7 +127,7 @@
       "refund_date": null,
       "listing_date": null,
       "price_band": "8,000~11,000",
-      "offer_price": null,
+      "offer_price": "6,000",
       "competition_ratio": null,
       "source_url": "http://www.38.co.kr/html/fund/?o=k"
     },
@@ -154,7 +154,7 @@
       "listing_date": null,
       "price_band": "12,300~16,600",
       "offer_price": "10,000",
-      "competition_ratio": null,
+      "competition_ratio": "5.22:1",
       "source_url": "http://www.38.co.kr/html/fund/?o=k"
     },
     {
@@ -575,42 +575,6 @@
       "source_url": "https://stockanalysis.com/private/anthropic/"
     },
     {
-      "name": "Football Manager SPAC Inc.",
-      "ticker": "FBLLU",
-      "exchange": "NASDAQ Global",
-      "sector": "",
-      "ipo_date": "2026-12-04",
-      "price": 10.0,
-      "valuation": null,
-      "raised": "$80,000,000",
-      "description": "",
-      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-12"
-    },
-    {
-      "name": "Research Alliance Corp V",
-      "ticker": "RACV",
-      "exchange": "TBD",
-      "sector": "",
-      "ipo_date": "2026-11-09",
-      "price": null,
-      "valuation": null,
-      "raised": "$62,000,000",
-      "description": "",
-      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-11"
-    },
-    {
-      "name": "Fairmount Biotech Opportunities Corp.",
-      "ticker": "FFM",
-      "exchange": "TBD",
-      "sector": "",
-      "ipo_date": "2026-12-02",
-      "price": null,
-      "valuation": null,
-      "raised": "$75,000,000.00",
-      "description": "",
-      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-12"
-    },
-    {
       "name": "WINDWARD BIO GROUP AG",
       "ticker": "WWB",
       "exchange": "NASDAQ Global",
@@ -738,7 +702,7 @@
       "ipo_date": "2026-11-23",
       "price": null,
       "valuation": null,
-      "raised": "$20,000,000",
+      "raised": "$26,285,712",
       "description": "",
       "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-11"
     },
@@ -813,6 +777,18 @@
       "raised": "$100,000,000",
       "description": "",
       "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-11"
+    },
+    {
+      "name": "Research Alliance Corp V",
+      "ticker": "RACV",
+      "exchange": "NASDAQ Capital",
+      "sector": "",
+      "ipo_date": "2026-12-02",
+      "price": 10.0,
+      "valuation": null,
+      "raised": "$62,000,000",
+      "description": "",
+      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-12"
     },
     {
       "name": "ZA Acquisition Corp. I",
@@ -897,6 +873,30 @@
       "raised": "$345,000,000",
       "description": "",
       "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-11"
+    },
+    {
+      "name": "Football Manager SPAC Inc.",
+      "ticker": "FBLLU",
+      "exchange": "NASDAQ Global",
+      "sector": "",
+      "ipo_date": "2026-12-04",
+      "price": 10.0,
+      "valuation": null,
+      "raised": "$80,000,000",
+      "description": "",
+      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-12"
+    },
+    {
+      "name": "Fairmount Biotech Opportunities Corp.",
+      "ticker": "FFM",
+      "exchange": "TBD",
+      "sector": "",
+      "ipo_date": "2026-12-02",
+      "price": null,
+      "valuation": null,
+      "raised": "$75,000,000.00",
+      "description": "",
+      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-12"
     },
     {
       "name": "Bambusa Therapeutics, Inc.",
@@ -1675,30 +1675,6 @@
       "price": null,
       "valuation": null,
       "raised": "$29,440,000",
-      "description": "",
-      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-09"
-    },
-    {
-      "name": "Allarity Acquisition Corp.",
-      "ticker": "ALLNU",
-      "exchange": "TBD",
-      "sector": "",
-      "ipo_date": "2026-09-10",
-      "price": null,
-      "valuation": null,
-      "raised": "$92,000,000",
-      "description": "",
-      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-09"
-    },
-    {
-      "name": "Elevation Acquisition Group Inc.",
-      "ticker": "ELEVU",
-      "exchange": "TBD",
-      "sector": "",
-      "ipo_date": "2026-09-10",
-      "price": null,
-      "valuation": null,
-      "raised": "$115,000,000",
       "description": "",
       "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-09"
     },
