@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T19:58:32+09:00",
+  "updated_at": "2026-12-11T20:52:24+09:00",
   "domestic": [
     {
       "name": "범한메카텍(구.두산메카텍)",
@@ -88,7 +88,7 @@
       "refund_date": null,
       "listing_date": null,
       "price_band": "9,700~12,200",
-      "offer_price": null,
+      "offer_price": "8,000",
       "competition_ratio": null,
       "source_url": "http://www.38.co.kr/html/fund/?o=k"
     },
@@ -101,20 +101,7 @@
       "refund_date": null,
       "listing_date": null,
       "price_band": "9,500~11,500",
-      "offer_price": null,
-      "competition_ratio": null,
-      "source_url": "http://www.38.co.kr/html/fund/?o=k"
-    },
-    {
-      "name": "KTE",
-      "market": "KOSDAQ",
-      "sector": "",
-      "subscription_start": "2026-12-14",
-      "subscription_end": "2026-12-15",
-      "refund_date": null,
-      "listing_date": null,
-      "price_band": "19,000~23,000",
-      "offer_price": null,
+      "offer_price": "11,500",
       "competition_ratio": null,
       "source_url": "http://www.38.co.kr/html/fund/?o=k"
     },
@@ -141,7 +128,7 @@
       "listing_date": null,
       "price_band": "10,000~13,000",
       "offer_price": "8,000",
-      "competition_ratio": null,
+      "competition_ratio": "1.60:1",
       "source_url": "http://www.38.co.kr/html/fund/?o=k"
     },
     {
@@ -390,6 +377,19 @@
       "offer_price": "15,300",
       "competition_ratio": "1253.39:1",
       "source_url": "http://www.38.co.kr/html/fund/?o=k"
+    },
+    {
+      "name": "크리에이츠",
+      "market": "KOSDAQ",
+      "sector": "",
+      "subscription_start": "2026-10-20",
+      "subscription_end": "2026-10-21",
+      "refund_date": null,
+      "listing_date": null,
+      "price_band": "15,000~18,000",
+      "offer_price": "15,000",
+      "competition_ratio": "6.92:1",
+      "source_url": "http://www.38.co.kr/html/fund/?o=k"
     }
   ],
   "international": [
@@ -573,6 +573,54 @@
       "raised": "$1,000,000,000",
       "description": "IPO Status: Filed · Expected: Nov 19 (valuation as of May 28, 2026)",
       "source_url": "https://stockanalysis.com/private/anthropic/"
+    },
+    {
+      "name": "Football Manager SPAC Inc.",
+      "ticker": "FBLLU",
+      "exchange": "NASDAQ Global",
+      "sector": "",
+      "ipo_date": "2026-12-04",
+      "price": 10.0,
+      "valuation": null,
+      "raised": "$80,000,000",
+      "description": "",
+      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-12"
+    },
+    {
+      "name": "Research Alliance Corp V",
+      "ticker": "RACV",
+      "exchange": "TBD",
+      "sector": "",
+      "ipo_date": "2026-11-09",
+      "price": null,
+      "valuation": null,
+      "raised": "$62,000,000",
+      "description": "",
+      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-11"
+    },
+    {
+      "name": "Judys Acquisition",
+      "ticker": "JUDYU",
+      "exchange": "TBD",
+      "sector": "",
+      "ipo_date": "2026-12-09",
+      "price": null,
+      "valuation": null,
+      "raised": "$120,750,000",
+      "description": "",
+      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-12"
+    },
+    {
+      "name": "Fairmount Biotech Opportunities Corp.",
+      "ticker": "FFM",
+      "exchange": "TBD",
+      "sector": "",
+      "ipo_date": "2026-12-02",
+      "price": null,
+      "valuation": null,
+      "raised": "$75,000,000.00",
+      "description": "",
+      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-12"
     },
     {
       "name": "WINDWARD BIO GROUP AG",
@@ -779,18 +827,6 @@
       "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-11"
     },
     {
-      "name": "Research Alliance Corp V",
-      "ticker": "RACV",
-      "exchange": "NASDAQ Capital",
-      "sector": "",
-      "ipo_date": "2026-12-02",
-      "price": 10.0,
-      "valuation": null,
-      "raised": "$62,000,000",
-      "description": "",
-      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-12"
-    },
-    {
       "name": "ZA Acquisition Corp. I",
       "ticker": "ZACAU",
       "exchange": "TBD",
@@ -873,30 +909,6 @@
       "raised": "$345,000,000",
       "description": "",
       "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-11"
-    },
-    {
-      "name": "Football Manager SPAC Inc.",
-      "ticker": "FBLLU",
-      "exchange": "NASDAQ Global",
-      "sector": "",
-      "ipo_date": "2026-12-04",
-      "price": 10.0,
-      "valuation": null,
-      "raised": "$80,000,000",
-      "description": "",
-      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-12"
-    },
-    {
-      "name": "Fairmount Biotech Opportunities Corp.",
-      "ticker": "FFM",
-      "exchange": "TBD",
-      "sector": "",
-      "ipo_date": "2026-12-02",
-      "price": null,
-      "valuation": null,
-      "raised": "$75,000,000.00",
-      "description": "",
-      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-12"
     },
     {
       "name": "Bambusa Therapeutics, Inc.",
@@ -1639,54 +1651,6 @@
       "price": null,
       "valuation": null,
       "raised": "$172,500,000",
-      "description": "",
-      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-09"
-    },
-    {
-      "name": "Meey Global Corp",
-      "ticker": null,
-      "exchange": "TBD",
-      "sector": "",
-      "ipo_date": "2026-09-11",
-      "price": null,
-      "valuation": null,
-      "raised": "$34,500,000",
-      "description": "",
-      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-09"
-    },
-    {
-      "name": "FuturePeak Acquisition Corp",
-      "ticker": "FTPKU",
-      "exchange": "TBD",
-      "sector": "",
-      "ipo_date": "2026-09-11",
-      "price": null,
-      "valuation": null,
-      "raised": "$86,250,000",
-      "description": "",
-      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-09"
-    },
-    {
-      "name": "Hao Feng Group Ltd.",
-      "ticker": "HFE",
-      "exchange": "TBD",
-      "sector": "",
-      "ipo_date": "2026-09-11",
-      "price": null,
-      "valuation": null,
-      "raised": "$29,440,000",
-      "description": "",
-      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-09"
-    },
-    {
-      "name": "FutureCore Acquisition Corp",
-      "ticker": "FTCRU",
-      "exchange": "TBD",
-      "sector": "",
-      "ipo_date": "2026-09-11",
-      "price": null,
-      "valuation": null,
-      "raised": "$86,250,000",
       "description": "",
       "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-09"
     },
