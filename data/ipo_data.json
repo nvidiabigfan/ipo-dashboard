@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T18:51:44+09:00",
+  "updated_at": "2026-12-14T19:21:58+09:00",
   "domestic": [
     {
       "name": "범한메카텍(구.두산메카텍)",
@@ -623,18 +623,6 @@
       "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-12"
     },
     {
-      "name": "WINDWARD BIO GROUP AG",
-      "ticker": "WWB",
-      "exchange": "NASDAQ Global",
-      "sector": "",
-      "ipo_date": "2026-11-13",
-      "price": 17.0,
-      "valuation": null,
-      "raised": "$174,999,989",
-      "description": "",
-      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-11"
-    },
-    {
       "name": "Modern Mining Technology Corp.",
       "ticker": "MDRN",
       "exchange": "NYSE MKT",
@@ -655,6 +643,18 @@
       "price": 18.0,
       "valuation": null,
       "raised": "$175,000,014",
+      "description": "",
+      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-11"
+    },
+    {
+      "name": "WINDWARD BIO GROUP AG",
+      "ticker": "WWB",
+      "exchange": "NASDAQ Global",
+      "sector": "",
+      "ipo_date": "2026-11-13",
+      "price": 17.0,
+      "valuation": null,
+      "raised": "$174,999,989",
       "description": "",
       "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-11"
     },
