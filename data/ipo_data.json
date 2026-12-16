@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-16T01:20:34+09:00",
+  "updated_at": "2026-12-16T19:01:32+09:00",
   "domestic": [
+    {
+      "name": "피지티",
+      "market": "KOSDAQ",
+      "sector": "",
+      "subscription_start": "2027-01-26",
+      "subscription_end": "2027-01-27",
+      "refund_date": null,
+      "listing_date": null,
+      "price_band": "15,000~18,000",
+      "offer_price": null,
+      "competition_ratio": null,
+      "source_url": "http://www.38.co.kr/html/fund/?o=k"
+    },
     {
       "name": "범한메카텍(구.두산메카텍)",
       "market": "KOSDAQ",
@@ -54,6 +67,19 @@
       "source_url": "http://www.38.co.kr/html/fund/?o=k"
     },
     {
+      "name": "제이앤티지",
+      "market": "KOSDAQ",
+      "sector": "",
+      "subscription_start": "2027-01-13",
+      "subscription_end": "2027-01-14",
+      "refund_date": null,
+      "listing_date": null,
+      "price_band": "21,000~26,000",
+      "offer_price": null,
+      "competition_ratio": null,
+      "source_url": "http://www.38.co.kr/html/fund/?o=k"
+    },
+    {
       "name": "BNK스팩4호",
       "market": "KOSDAQ",
       "sector": "",
@@ -62,19 +88,6 @@
       "refund_date": null,
       "listing_date": null,
       "price_band": "2,000~2,000",
-      "offer_price": null,
-      "competition_ratio": null,
-      "source_url": "http://www.38.co.kr/html/fund/?o=k"
-    },
-    {
-      "name": "피지티",
-      "market": "KOSDAQ",
-      "sector": "",
-      "subscription_start": "2026-12-17",
-      "subscription_end": "2026-12-18",
-      "refund_date": null,
-      "listing_date": null,
-      "price_band": "18,000~20,000",
       "offer_price": null,
       "competition_ratio": null,
       "source_url": "http://www.38.co.kr/html/fund/?o=k"
@@ -377,19 +390,6 @@
       "offer_price": "15,300",
       "competition_ratio": "1253.39:1",
       "source_url": "http://www.38.co.kr/html/fund/?o=k"
-    },
-    {
-      "name": "크리에이츠",
-      "market": "KOSDAQ",
-      "sector": "",
-      "subscription_start": "2026-10-20",
-      "subscription_end": "2026-10-21",
-      "refund_date": null,
-      "listing_date": null,
-      "price_band": "15,000~18,000",
-      "offer_price": "15,000",
-      "competition_ratio": "6.92:1",
-      "source_url": "http://www.38.co.kr/html/fund/?o=k"
     }
   ],
   "international": [
@@ -573,78 +573,6 @@
       "raised": "$1,000,000,000",
       "description": "IPO Status: Filed · Expected: Nov 19 (valuation as of May 28, 2026)",
       "source_url": "https://stockanalysis.com/private/anthropic/"
-    },
-    {
-      "name": "Football Manager SPAC Inc.",
-      "ticker": "FBLLU",
-      "exchange": "NASDAQ Global",
-      "sector": "",
-      "ipo_date": "2026-12-04",
-      "price": 10.0,
-      "valuation": null,
-      "raised": "$80,000,000",
-      "description": "",
-      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-12"
-    },
-    {
-      "name": "Research Alliance Corp V",
-      "ticker": "RACV",
-      "exchange": "TBD",
-      "sector": "",
-      "ipo_date": "2026-11-09",
-      "price": null,
-      "valuation": null,
-      "raised": "$62,000,000",
-      "description": "",
-      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-11"
-    },
-    {
-      "name": "Kartoon Studios Acquisition Corp",
-      "ticker": "KACQU",
-      "exchange": "TBD",
-      "sector": "",
-      "ipo_date": "2026-11-05",
-      "price": null,
-      "valuation": null,
-      "raised": "$132,250,000",
-      "description": "",
-      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-11"
-    },
-    {
-      "name": "Energia Acquisition Corp",
-      "ticker": "EACU",
-      "exchange": "TBD",
-      "sector": "",
-      "ipo_date": "2026-12-14",
-      "price": null,
-      "valuation": null,
-      "raised": "$115,000,000",
-      "description": "",
-      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-12"
-    },
-    {
-      "name": "Judys Acquisition",
-      "ticker": "JUDYU",
-      "exchange": "TBD",
-      "sector": "",
-      "ipo_date": "2026-12-09",
-      "price": null,
-      "valuation": null,
-      "raised": "$120,750,000",
-      "description": "",
-      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-12"
-    },
-    {
-      "name": "Fairmount Biotech Opportunities Corp.",
-      "ticker": "FFM",
-      "exchange": "TBD",
-      "sector": "",
-      "ipo_date": "2026-12-02",
-      "price": null,
-      "valuation": null,
-      "raised": "$75,000,000",
-      "description": "",
-      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-12"
     },
     {
       "name": "WINDWARD BIO GROUP AG",
@@ -851,6 +779,18 @@
       "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-11"
     },
     {
+      "name": "Research Alliance Corp V",
+      "ticker": "RACV",
+      "exchange": "NASDAQ Capital",
+      "sector": "",
+      "ipo_date": "2026-12-02",
+      "price": 10.0,
+      "valuation": null,
+      "raised": "$62,000,000",
+      "description": "",
+      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-12"
+    },
+    {
       "name": "ZA Acquisition Corp. I",
       "ticker": "ZACAU",
       "exchange": "TBD",
@@ -911,6 +851,18 @@
       "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-11"
     },
     {
+      "name": "Kartoon Studios Acquisition Corp",
+      "ticker": "KACQU",
+      "exchange": "NYSE",
+      "sector": "",
+      "ipo_date": "2026-12-16",
+      "price": null,
+      "valuation": null,
+      "raised": "$132,250,000",
+      "description": "",
+      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-12"
+    },
+    {
       "name": "Churchill Capital Corp XIV",
       "ticker": "CXIVU",
       "exchange": "TBD",
@@ -921,6 +873,54 @@
       "raised": "$345,000,000",
       "description": "",
       "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-11"
+    },
+    {
+      "name": "Football Manager SPAC Inc.",
+      "ticker": "FBLLU",
+      "exchange": "NASDAQ Global",
+      "sector": "",
+      "ipo_date": "2026-12-04",
+      "price": 10.0,
+      "valuation": null,
+      "raised": "$80,000,000",
+      "description": "",
+      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-12"
+    },
+    {
+      "name": "Energia Acquisition Corp",
+      "ticker": "EACU",
+      "exchange": "TBD",
+      "sector": "",
+      "ipo_date": "2026-12-14",
+      "price": null,
+      "valuation": null,
+      "raised": "$115,000,000",
+      "description": "",
+      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-12"
+    },
+    {
+      "name": "Judys Acquisition",
+      "ticker": "JUDYU",
+      "exchange": "TBD",
+      "sector": "",
+      "ipo_date": "2026-12-09",
+      "price": null,
+      "valuation": null,
+      "raised": "$120,750,000",
+      "description": "",
+      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-12"
+    },
+    {
+      "name": "Fairmount Biotech Opportunities Corp.",
+      "ticker": "FFM",
+      "exchange": "TBD",
+      "sector": "",
+      "ipo_date": "2026-12-02",
+      "price": null,
+      "valuation": null,
+      "raised": "$75,000,000",
+      "description": "",
+      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-12"
     },
     {
       "name": "Bambusa Therapeutics, Inc.",
@@ -1639,18 +1639,6 @@
       "price": null,
       "valuation": null,
       "raised": "$23,000,000",
-      "description": "",
-      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-09"
-    },
-    {
-      "name": "Lower Cross Acquisitions Corp",
-      "ticker": "LCACU",
-      "exchange": "TBD",
-      "sector": "",
-      "ipo_date": "2026-09-16",
-      "price": null,
-      "valuation": null,
-      "raised": "$230,000,000",
       "description": "",
       "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-09"
     },
