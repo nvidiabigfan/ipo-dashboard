@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T19:01:32+09:00",
+  "updated_at": "2026-12-17T11:56:31+09:00",
   "domestic": [
     {
       "name": "피지티",
@@ -436,9 +436,9 @@
       "sector": "Data & AI Platform",
       "ipo_date": null,
       "price": null,
-      "valuation": "$190B",
+      "valuation": "$236B",
       "raised": null,
-      "description": "IPO Status: n/a · Expected: n/a (valuation as of Aug 13, 2026)",
+      "description": "IPO Status: n/a · Expected: n/a (valuation as of Dec 16, 2026)",
       "source_url": "https://stockanalysis.com/private/databricks/"
     },
     {
@@ -714,7 +714,7 @@
       "ipo_date": "2026-11-20",
       "price": null,
       "valuation": null,
-      "raised": "$30,000,000",
+      "raised": "$30,000,000.00",
       "description": "",
       "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-11"
     },
@@ -858,7 +858,7 @@
       "ipo_date": "2026-12-16",
       "price": null,
       "valuation": null,
-      "raised": "$132,250,000",
+      "raised": "$115,000,000",
       "description": "",
       "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-12"
     },
@@ -1471,18 +1471,6 @@
       "price": 10.0,
       "valuation": null,
       "raised": "$150,000,000",
-      "description": "",
-      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-09"
-    },
-    {
-      "name": "Haymaker Acquisition Corp V",
-      "ticker": "HYACU",
-      "exchange": "NYSE",
-      "sector": "",
-      "ipo_date": "2026-09-17",
-      "price": 10.0,
-      "valuation": null,
-      "raised": "$250,000,000",
       "description": "",
       "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-09"
     },
