@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T10:34:40+09:00",
+  "updated_at": "2026-12-21T10:44:12+09:00",
   "domestic": [
     {
       "name": "피지티",
@@ -1531,30 +1531,6 @@
       "price": null,
       "valuation": null,
       "raised": "",
-      "description": "",
-      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-09"
-    },
-    {
-      "name": "Silicon Valley Acquisition Corp. II",
-      "ticker": "SVATU",
-      "exchange": "TBD",
-      "sector": "",
-      "ipo_date": "2026-09-21",
-      "price": null,
-      "valuation": null,
-      "raised": "$253,000,000",
-      "description": "",
-      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-09"
-    },
-    {
-      "name": "Sprout Red International Ltd",
-      "ticker": "FYH",
-      "exchange": "TBD",
-      "sector": "",
-      "ipo_date": "2026-09-21",
-      "price": null,
-      "valuation": null,
-      "raised": "$1,000,000",
       "description": "",
       "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-09"
     },
