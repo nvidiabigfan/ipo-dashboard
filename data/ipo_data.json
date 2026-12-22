@@ -1,6 +1,19 @@
 {
-  "updated_at": "2026-12-21T10:44:12+09:00",
+  "updated_at": "2026-12-22T12:38:21+09:00",
   "domestic": [
+    {
+      "name": "바이다",
+      "market": "KOSDAQ",
+      "sector": "",
+      "subscription_start": "2027-02-02",
+      "subscription_end": "2027-02-03",
+      "refund_date": null,
+      "listing_date": null,
+      "price_band": "7,000~9,000",
+      "offer_price": null,
+      "competition_ratio": null,
+      "source_url": "http://www.38.co.kr/html/fund/?o=k"
+    },
     {
       "name": "피지티",
       "market": "KOSDAQ",
@@ -376,19 +389,6 @@
       "price_band": "7,600~9,000",
       "offer_price": "9,000",
       "competition_ratio": "1410.87:1",
-      "source_url": "http://www.38.co.kr/html/fund/?o=k"
-    },
-    {
-      "name": "티앤이코리아",
-      "market": "KOSDAQ",
-      "sector": "",
-      "subscription_start": "2026-10-20",
-      "subscription_end": "2026-10-21",
-      "refund_date": null,
-      "listing_date": null,
-      "price_band": "12,600~15,300",
-      "offer_price": "15,300",
-      "competition_ratio": "1253.39:1",
       "source_url": "http://www.38.co.kr/html/fund/?o=k"
     }
   ],
