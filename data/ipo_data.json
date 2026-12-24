@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T12:00:42+09:00",
+  "updated_at": "2026-12-24T11:58:53+09:00",
   "domestic": [
     {
       "name": "바이다",
@@ -49,6 +49,19 @@
       "refund_date": null,
       "listing_date": null,
       "price_band": "5,000~6,000",
+      "offer_price": null,
+      "competition_ratio": null,
+      "source_url": "http://www.38.co.kr/html/fund/?o=k"
+    },
+    {
+      "name": "비앤비코리아",
+      "market": "KOSDAQ",
+      "sector": "",
+      "subscription_start": "2027-01-21",
+      "subscription_end": "2027-01-22",
+      "refund_date": null,
+      "listing_date": null,
+      "price_band": "60,000~70,000",
       "offer_price": null,
       "competition_ratio": null,
       "source_url": "http://www.38.co.kr/html/fund/?o=k"
@@ -376,19 +389,6 @@
       "price_band": "14,000~17,000",
       "offer_price": "17,000",
       "competition_ratio": "684.73:1",
-      "source_url": "http://www.38.co.kr/html/fund/?o=k"
-    },
-    {
-      "name": "인텔리빅스",
-      "market": "KOSDAQ",
-      "sector": "",
-      "subscription_start": "2026-10-21",
-      "subscription_end": "2026-10-22",
-      "refund_date": null,
-      "listing_date": null,
-      "price_band": "7,600~9,000",
-      "offer_price": "9,000",
-      "competition_ratio": "1410.87:1",
       "source_url": "http://www.38.co.kr/html/fund/?o=k"
     }
   ],
