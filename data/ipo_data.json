@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T11:58:53+09:00",
+  "updated_at": "2026-12-25T11:51:46+09:00",
   "domestic": [
     {
       "name": "바이다",
@@ -1415,18 +1415,6 @@
       "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-09"
     },
     {
-      "name": "Bluerock Acquisition Corp. II",
-      "ticker": "BRRKU",
-      "exchange": "NASDAQ Global",
-      "sector": "",
-      "ipo_date": "2026-09-25",
-      "price": 10.0,
-      "valuation": null,
-      "raised": "$150,000,000",
-      "description": "",
-      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-09"
-    },
-    {
       "name": "Primagrove Ltd",
       "ticker": "YHTE",
       "exchange": "TBD",
@@ -1483,42 +1471,6 @@
       "price": null,
       "valuation": null,
       "raised": "$230,000,000",
-      "description": "",
-      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-09"
-    },
-    {
-      "name": "Regenlab USA Inc.",
-      "ticker": "RGNA",
-      "exchange": "TBD",
-      "sector": "",
-      "ipo_date": "2026-09-25",
-      "price": null,
-      "valuation": null,
-      "raised": "$23,000,000",
-      "description": "",
-      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-09"
-    },
-    {
-      "name": "TFP Group Ltd",
-      "ticker": "TFP",
-      "exchange": "TBD",
-      "sector": "",
-      "ipo_date": "2026-09-25",
-      "price": null,
-      "valuation": null,
-      "raised": "$100,000,000",
-      "description": "",
-      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-09"
-    },
-    {
-      "name": "MED-X, INC.",
-      "ticker": "MXRX",
-      "exchange": "TBD",
-      "sector": "",
-      "ipo_date": "2026-09-25",
-      "price": null,
-      "valuation": null,
-      "raised": "",
       "description": "",
       "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-09"
     },
