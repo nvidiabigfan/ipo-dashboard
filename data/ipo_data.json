@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T11:08:32+09:00",
+  "updated_at": "2026-12-28T11:33:36+09:00",
   "domestic": [
     {
       "name": "바이다",
@@ -1435,42 +1435,6 @@
       "price": null,
       "valuation": null,
       "raised": "$86,250,000",
-      "description": "",
-      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-09"
-    },
-    {
-      "name": "Source Agriventures Inc.",
-      "ticker": "SRAV",
-      "exchange": "TBD",
-      "sector": "",
-      "ipo_date": "2026-09-28",
-      "price": null,
-      "valuation": null,
-      "raised": "$15,000,000",
-      "description": "",
-      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-09"
-    },
-    {
-      "name": "Orange Street Acquisition Corp",
-      "ticker": "OSACU",
-      "exchange": "TBD",
-      "sector": "",
-      "ipo_date": "2026-09-28",
-      "price": null,
-      "valuation": null,
-      "raised": "$74,750,000",
-      "description": "",
-      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-09"
-    },
-    {
-      "name": "Calm Seas Acquisition Corp.",
-      "ticker": "CSEAU",
-      "exchange": "TBD",
-      "sector": "",
-      "ipo_date": "2026-09-28",
-      "price": null,
-      "valuation": null,
-      "raised": "$230,000,000",
       "description": "",
       "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-09"
     },
