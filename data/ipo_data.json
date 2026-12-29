@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T11:33:36+09:00",
+  "updated_at": "2026-12-29T13:31:25+09:00",
   "domestic": [
     {
       "name": "바이다",
@@ -1403,18 +1403,6 @@
       "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-10"
     },
     {
-      "name": "ROZE AI INC.",
-      "ticker": "RZAI",
-      "exchange": "NASDAQ Capital",
-      "sector": "",
-      "ipo_date": "2026-09-29",
-      "price": null,
-      "valuation": null,
-      "raised": "",
-      "description": "",
-      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-09"
-    },
-    {
       "name": "Primagrove Ltd",
       "ticker": "YHTE",
       "exchange": "TBD",
@@ -1423,18 +1411,6 @@
       "price": null,
       "valuation": null,
       "raised": "$43,125,000.00",
-      "description": "",
-      "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-09"
-    },
-    {
-      "name": "MNBS Acquisition Corp.",
-      "ticker": "MNBSU",
-      "exchange": "TBD",
-      "sector": "",
-      "ipo_date": "2026-09-29",
-      "price": null,
-      "valuation": null,
-      "raised": "$86,250,000",
       "description": "",
       "source_url": "https://api.nasdaq.com/api/ipo/calendar?date=2026-09"
     },
